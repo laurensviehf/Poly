@@ -83,7 +83,7 @@
       <file>Protokoll.bcf</file>
     </requires>
     <requires type="editable">
-      <file>Emulsion.bib</file>
+      <file>Ferrocene.bib</file>
     </requires>
   </external>
 </requests>

@@ -555,10 +555,15 @@ INPUT ./Bilder/Mechanismus1.png
 INPUT ./Bilder/Mechanismus1.png
 INPUT ./Bilder/Mechanismus1.png
 INPUT ./Bilder/Mechanismus1.png
+INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecsl1000.tfm
+INPUT ./Bilder/Mechanismus2.png
+INPUT ./Bilder/Mechanismus2.png
+INPUT ./Bilder/Mechanismus2.png
+INPUT ./Bilder/Mechanismus2.png
+INPUT ./Bilder/Mechanismus2.png
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecrm0700.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecrm0500.tfm
-INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecsl1000.tfm
 INPUT build/Protokoll.aux
 INPUT build/Protokoll.out
 INPUT build/Protokoll.out
