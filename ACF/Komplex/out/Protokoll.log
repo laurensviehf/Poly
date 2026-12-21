@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  21 DEC 2026 20:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  21 DEC 2026 21:14
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1852,21 +1852,21 @@ File: Bilder/Mechanismus1.png Graphic file (type png)
 Package pdftex.def Info: Bilder/Mechanismus1.png  used on input line 123.
 (pdftex.def)             Requested size: 418.25368pt x 273.97058pt.
  [2 <./Bilder/RGL.png> <./Bilder/Mechanismus1.png>]
-<Bilder/Mechanismus2.png, id=41, 855.195pt x 352.31625pt>
+<Bilder/Mechanismus2.png, id=42, 855.195pt x 352.31625pt>
 File: Bilder/Mechanismus2.png Graphic file (type png)
 <use Bilder/Mechanismus2.png>
 Package pdftex.def Info: Bilder/Mechanismus2.png  used on input line 134.
 (pdftex.def)             Requested size: 418.25368pt x 172.30853pt.
 
 
-LaTeX Warning: Command \textdegree invalid in math mode on input line 144.
+LaTeX Warning: Command \textdegree invalid in math mode on input line 145.
 
 
-LaTeX Warning: Command \textdegree invalid in math mode on input line 144.
+LaTeX Warning: Command \textdegree invalid in math mode on input line 145.
 
 Missing character: There is no ° in font cmr10!
 
-LaTeX Warning: Empty bibliography on input line 158.
+LaTeX Warning: Empty bibliography on input line 160.
 
 [3 <./Bilder/Mechanismus2.png>] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.aux)
  ***********
@@ -1880,13 +1880,13 @@ Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 Here is how much of TeX's memory you used:
  58189 strings out of 467867
  1389851 string characters out of 5418334
- 2398991 words of memory out of 5000000
+ 2399991 words of memory out of 5000000
  86283 multiletter control sequences out of 15000+600000
  644730 words of font info for 81 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,19n,118p,11311b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0900.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.pdf (4 pages, 249989 bytes).
+Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.pdf (4 pages, 253219 bytes).
 PDF statistics:
  115 PDF objects out of 1000 (max. 8388607)
  11 named destinations out of 1000 (max. 500000)

@@ -530,6 +530,8 @@ INPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\ou
 INPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.toc
 INPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.toc
 OUTPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.toc
+INPUT C:\Users\rothf\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0700.tfm
+INPUT C:\Users\rothf\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0500.tfm
 INPUT .\Bilder\RGL.png
 INPUT .\Bilder\RGL.png
 INPUT .\Bilder\RGL.png
@@ -555,8 +557,6 @@ INPUT .\Bilder\Mechanismus2.png
 INPUT .\Bilder\Mechanismus2.png
 INPUT .\Bilder\Mechanismus2.png
 INPUT C:\Users\rothf\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\tcrm1000.tfm
-INPUT C:\Users\rothf\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0700.tfm
-INPUT C:\Users\rothf\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0500.tfm
 INPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.aux
 INPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.run.xml
 OUTPUT c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Komplex\out\Protokoll.run.xml
