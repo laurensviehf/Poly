@@ -1,21 +1,20 @@
 # Fdb version 4
-["biber build/Protokoll"] 0 "build/Protokoll.bcf" "build/Protokoll.bbl" "build/Protokoll" 1797882107.56959 0
-  "Emulsion.bib" 0 -1 0 ""
-  "build/Protokoll.bcf" 0 -1 0 "pdflatex"
+["biber build/Protokoll"] 1797882125.72359 "build/Protokoll.bcf" "build/Protokoll.bbl" "build/Protokoll" 1797882616.03708 0
+  "build/Protokoll.bcf" 1797882615 108129 3f6bc129a8b23fdf671bcc80edff0fef "pdflatex"
   (generated)
   "build/Protokoll.bbl"
   "build/Protokoll.blg"
   (rewritten before read)
-["pdflatex"] 1797882103.08932 "d:/Dokumente/Uni laptop/Chemie/Poly/ACF/Komplex/Protokoll.tex" "build/Protokoll.pdf" "Protokoll" 1797882107.57048 0
+["pdflatex"] 1797882612.52099 "d:/Dokumente/Uni laptop/Chemie/Poly/ACF/Komplex/Protokoll.tex" "build/Protokoll.pdf" "Protokoll" 1797882616.03799 0
   "Bilder/Mechanismus1.png" 1797881813 57702 53ff7bc87673662c4871bcfd2a78ca42 ""
   "Bilder/Mechanismus2.png" 1797882031 48415 6562cc5761ab39031ebda9221c9d37d8 ""
   "Bilder/RGL.png" 1797881364 24054 c0796bc7dcb64d355c00d0c65ac8d1aa ""
-  "Protokoll.tex" 1797882102 5410 34a0cf0d657bd0d0292c2843a67e048c ""
-  "build/Protokoll.aux" 1797882106 2751 e0a12d7a163fbd63e53fdb65a2895ff1 "pdflatex"
-  "build/Protokoll.bbl" 0 -1 0 "biber build/Protokoll"
-  "build/Protokoll.out" 1797882106 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "build/Protokoll.run.xml" 1797882106 2477 e8ae38870723c56c2fb1ace9a4d9dc81 "pdflatex"
-  "build/Protokoll.toc" 1797882106 430 616099932ded7ee37555c2cac3cced2b "pdflatex"
+  "Protokoll.tex" 1797882611 5389 d04ffebc4f0c1c5193c8dc81086cc660 ""
+  "build/Protokoll.aux" 1797882615 2774 90ac16c032768494417b57e9efaaad99 "pdflatex"
+  "build/Protokoll.bbl" 1797882163 486 76d65a242ec496c9b4361af646ff12cb "biber build/Protokoll"
+  "build/Protokoll.out" 1797882615 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "build/Protokoll.run.xml" 1797882615 2478 6170c56617899746c55965d7c56a8edb "pdflatex"
+  "build/Protokoll.toc" 1797882615 430 616099932ded7ee37555c2cac3cced2b "pdflatex"
   "c:/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1713295977 2971 def0b6c1f0b107b3b936def894055589 ""
   "c:/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1713296793 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecbx1000.tfm" 1713296446 3584 2d666ecf6d466d8b007246bc2f94d9da ""
@@ -323,7 +322,7 @@
   "c:/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1713300443 5519690 1698f96789543a09b6b0e33aada59581 ""
   "c:/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1713300629 8222510 1d715446f99c4a441624fedc23e92ee4 ""
   "c:/texlive/2024/texmf.cnf" 1713300414 713 e69b156964470283e0530f5060668171 ""
-  "d:/Dokumente/Uni laptop/Chemie/Poly/ACF/Komplex/Protokoll.tex" 1797882102 5410 34a0cf0d657bd0d0292c2843a67e048c ""
+  "d:/Dokumente/Uni laptop/Chemie/Poly/ACF/Komplex/Protokoll.tex" 1797882611 5389 d04ffebc4f0c1c5193c8dc81086cc660 ""
   (generated)
   "build/Protokoll.aux"
   "build/Protokoll.bcf"

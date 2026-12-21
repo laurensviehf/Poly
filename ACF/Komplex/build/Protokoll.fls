@@ -477,6 +477,11 @@ INPUT c:/texlive/2024/texmf-dist/tex/latex/biblatex/lbx/german.lbx
 INPUT c:/texlive/2024/texmf-dist/tex/latex/biblatex/lbx/german.lbx
 INPUT c:/texlive/2024/texmf-dist/tex/latex/biblatex/lbx/german.lbx
 OUTPUT build/Protokoll.bcf
+INPUT build/Protokoll.bbl
+INPUT build/Protokoll.bbl
+INPUT build/Protokoll.bbl
+INPUT build/Protokoll.bbl
+INPUT build/Protokoll.bbl
 INPUT build/Protokoll.out
 INPUT build/Protokoll.out
 INPUT build/Protokoll.out
