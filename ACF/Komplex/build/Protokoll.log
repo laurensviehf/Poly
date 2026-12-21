@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.4.16)  21 DEC 2026 11:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.4.16)  21 DEC 2026 12:25
 entering extended mode
  \write18 enabled.
  file:line:error style messages enabled.
@@ -1829,10 +1829,23 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
                    \relax 
 l.102 \newpage
                [1]
+<Bilder/RGL.png, id=31, 379.4175pt x 170.88844pt>
+File: Bilder/RGL.png Graphic file (type png)
+<use Bilder/RGL.png>
+Package pdftex.def Info: Bilder/RGL.png  used on input line 108.
+(pdftex.def)             Requested size: 418.25368pt x 188.38463pt.
 
-LaTeX Warning: Empty bibliography on input line 124.
 
-[2] (build/Protokoll.aux)
+LaTeX Warning: Command \textdegree invalid in math mode on input line 118.
+
+
+LaTeX Warning: Command \textdegree invalid in math mode on input line 118.
+
+Missing character: There is no ° in font cmr10!
+
+LaTeX Warning: Empty bibliography on input line 136.
+
+[2 <./Bilder/RGL.png>] (build/Protokoll.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-03-14>
@@ -1844,18 +1857,18 @@ Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 57788 strings out of 474103
- 1370178 string characters out of 5747481
- 2369800 words of memory out of 5000000
- 79364 multiletter control sequences out of 15000+600000
- 570658 words of font info for 70 fonts, out of 8000000 for 9000
+ 57817 strings out of 474103
+ 1370644 string characters out of 5747481
+ 2372831 words of memory out of 5000000
+ 79387 multiletter control sequences out of 15000+600000
+ 573978 words of font info for 75 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,19n,107p,10981b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on build/Protokoll.pdf (3 pages, 93549 bytes).
+<c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
+Output written on build/Protokoll.pdf (3 pages, 154312 bytes).
 PDF statistics:
- 78 PDF objects out of 1000 (max. 8388607)
- 62 compressed objects within 1 object stream
- 9 named destinations out of 1000 (max. 500000)
- 53 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 112 PDF objects out of 1000 (max. 8388607)
+ 82 compressed objects within 1 object stream
+ 10 named destinations out of 1000 (max. 500000)
+ 58 words of extra memory for PDF output out of 10000 (max. 10000000)
 
