@@ -550,6 +550,11 @@ INPUT ./Bilder/RGL.png
 INPUT ./Bilder/RGL.png
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecrm0900.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecti1000.tfm
+INPUT ./Bilder/Mechanismus1.png
+INPUT ./Bilder/Mechanismus1.png
+INPUT ./Bilder/Mechanismus1.png
+INPUT ./Bilder/Mechanismus1.png
+INPUT ./Bilder/Mechanismus1.png
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecrm0700.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecrm0500.tfm
