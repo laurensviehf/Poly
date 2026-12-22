@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber build/Protokoll"] 0 "build/Protokoll.bcf" "build/Protokoll.bbl" "build/Protokoll" 1797941440.14482 -1
-  "Ferrocene.bib" 1797937839 6165 78365fe2266ef3fa88769f06037e1ca0 ""
-  "build/Protokoll.bcf" 1797941438 108190 2e652a24cb223775fc484adf82a4180a "pdflatex"
+["biber build/Protokoll"] 1797941474.41845 "build/Protokoll.bcf" "build/Protokoll.bbl" "build/Protokoll" 1797941497.46469 0
+  "build/Protokoll.bcf" 1797941496 108190 2e652a24cb223775fc484adf82a4180a "pdflatex"
   (generated)
   "build/Protokoll.bbl"
   "build/Protokoll.blg"
   (rewritten before read)
-["pdflatex"] 1797941431.43339 "c:/Users/rothc/Documents/Latex_Laurens/Poly/Poly/ACF/Komplex/Protokoll.tex" "build/Protokoll.pdf" "Protokoll" 1797941440.14748 0
+["pdflatex"] 1797941488.3308 "c:/Users/rothc/Documents/Latex_Laurens/Poly/Poly/ACF/Komplex/Protokoll.tex" "build/Protokoll.pdf" "Protokoll" 1797941497.46756 0
+  "Bilder/DC.png" 1797941446 6106 f033155302fb8c933526417ad3f551f8 ""
   "Bilder/Mechanismus1.png" 1797937839 57702 53ff7bc87673662c4871bcfd2a78ca42 ""
   "Bilder/Mechanismus2.png" 1797937839 48415 6562cc5761ab39031ebda9221c9d37d8 ""
   "Bilder/RGL.png" 1797937839 24054 c0796bc7dcb64d355c00d0c65ac8d1aa ""
@@ -69,6 +69,7 @@
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmsy6.tfm" 1136765053 1116 933a60c408fc0a863a92debe84b2d294 ""
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmsy9.tfm" 1136765053 1116 25a7bf822c58caf309a702ef79f4afbb ""
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1247596667 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
+  "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb" 1247596667 36281 c355509802a035cadc5f15869451dcee ""
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb" 1247596667 36094 798f80770b3b148ceedd006d487db67c ""
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1247596667 35752 024fb6c41858982481f6968b5fc26508 ""
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1247596667 32734 69e00a6b65cedb993666e42eedb3d48f ""
@@ -331,12 +332,12 @@
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/rothc/AppData/Local/Programs/MiKTeX/tex/latex/xfrac/xfrac.sty" 1718270407 14945 a207ee7fd6b8cf6d82afb367c583ddd3 ""
   "NMR/FRLV_001_dppf1.pdf" 1797937839 101112 5b9d4dee7818e863d1921105f011c315 ""
-  "Protokoll.tex" 1797941421 7260 7851b266d147f7a3113e474f9b330bfa ""
-  "build/Protokoll.aux" 1797941438 2923 713934dea9b4bfb224bf145bd207b59a "pdflatex"
-  "build/Protokoll.bbl" 1797938576 486 76d65a242ec496c9b4361af646ff12cb "biber build/Protokoll"
-  "build/Protokoll.run.xml" 1797941438 2478 6170c56617899746c55965d7c56a8edb "pdflatex"
-  "build/Protokoll.toc" 1797941438 364 cfe6a6fbe00394e8732ab3359a3a5734 "pdflatex"
-  "c:/Users/rothc/Documents/Latex_Laurens/Poly/Poly/ACF/Komplex/Protokoll.tex" 1797941421 7260 7851b266d147f7a3113e474f9b330bfa ""
+  "Protokoll.tex" 1797941446 7924 004d02dab0414b9aaaf673532e37546f ""
+  "build/Protokoll.aux" 1797941496 3421 03974445da99837cb2fab55fe7279ba1 "pdflatex"
+  "build/Protokoll.bbl" 1797941479 486 76d65a242ec496c9b4361af646ff12cb "biber build/Protokoll"
+  "build/Protokoll.run.xml" 1797941496 2478 6170c56617899746c55965d7c56a8edb "pdflatex"
+  "build/Protokoll.toc" 1797941496 364 2ff58c65017641a315e1672039f26820 "pdflatex"
+  "c:/Users/rothc/Documents/Latex_Laurens/Poly/Poly/ACF/Komplex/Protokoll.tex" 1797941446 7924 004d02dab0414b9aaaf673532e37546f ""
   (generated)
   "build/Protokoll.aux"
   "build/Protokoll.bcf"

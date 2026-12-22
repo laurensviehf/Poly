@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.27)  22 DEC 2026 13:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.27)  22 DEC 2026 13:11
 entering extended mode
  \write18 enabled.
  file:line:error style messages enabled.
@@ -1841,6 +1841,13 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
                    \relax 
 l.102 \newpage
                [1]
+
+Package caption Warning: \label without proper reference on input line 113.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `RGL' on page 2 undefined on input line 108.
+
 <Bilder/RGL.png, id=28, 512.66531pt x 240.14719pt>
 File: Bilder/RGL.png Graphic file (type png)
 <use Bilder/RGL.png>
@@ -1849,53 +1856,62 @@ Package pdftex.def Info: Bilder/RGL.png  used on input line 112.
 <Bilder/Mechanismus1.png, id=30, 883.80188pt x 578.91281pt>
 File: Bilder/Mechanismus1.png Graphic file (type png)
 <use Bilder/Mechanismus1.png>
-Package pdftex.def Info: Bilder/Mechanismus1.png  used on input line 123.
+Package pdftex.def Info: Bilder/Mechanismus1.png  used on input line 122.
 (pdftex.def)             Requested size: 418.25368pt x 273.97058pt.
- [2 <./Bilder/RGL.png> <./Bilder/Mechanismus1.png>]
+[2 <./Bilder/RGL.png> <./Bilder/Mechanismus1.png>]
 <Bilder/Mechanismus2.png, id=42, 855.195pt x 352.31625pt>
 File: Bilder/Mechanismus2.png Graphic file (type png)
 <use Bilder/Mechanismus2.png>
-Package pdftex.def Info: Bilder/Mechanismus2.png  used on input line 134.
+Package pdftex.def Info: Bilder/Mechanismus2.png  used on input line 133.
 (pdftex.def)             Requested size: 418.25368pt x 172.30853pt.
 
 
-LaTeX Warning: Command \textdegree invalid in math mode on input line 145.
+LaTeX Warning: Command \textdegree invalid in math mode on input line 144.
 
 
-LaTeX Warning: Command \textdegree invalid in math mode on input line 145.
+LaTeX Warning: Command \textdegree invalid in math mode on input line 144.
 
 Missing character: There is no ° in font cmr10!
-[3 <./Bilder/Mechanismus2.png>]
-<NMR/FRLV_001_dppf1.pdf, id=53, 844.15375pt x 597.23125pt>
+<Bilder/DC.png, id=43, 164.11313pt x 355.3275pt>
+File: Bilder/DC.png Graphic file (type png)
+<use Bilder/DC.png>
+Package pdftex.def Info: Bilder/DC.png  used on input line 153.
+(pdftex.def)             Requested size: 65.64407pt x 142.12846pt.
+[3 <./Bilder/Mechanismus2.png> <./Bilder/DC.png>]
+<NMR/FRLV_001_dppf1.pdf, id=56, 844.15375pt x 597.23125pt>
 File: NMR/FRLV_001_dppf1.pdf Graphic file (type pdf)
 <use NMR/FRLV_001_dppf1.pdf>
-Package pdftex.def Info: NMR/FRLV_001_dppf1.pdf  used on input line 159.
+Package pdftex.def Info: NMR/FRLV_001_dppf1.pdf  used on input line 165.
 (pdftex.def)             Requested size: 418.25368pt x 295.91743pt.
 
 
-LaTeX Warning: Empty bibliography on input line 168.
+LaTeX Warning: Empty bibliography on input line 175.
 
 [4 <./NMR/FRLV_001_dppf1.pdf>] (c:\Users\rothc\Documents\Latex_Laurens\Poly\Poly\ACF\Komplex\build\Protokoll.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
 Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 \openout1 = `Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 58240 strings out of 467867
- 1390374 string characters out of 5418334
- 2403136 words of memory out of 5000000
- 86316 multiletter control sequences out of 15000+600000
+ 58249 strings out of 467867
+ 1390533 string characters out of 5418334
+ 2403419 words of memory out of 5000000
+ 86324 multiletter control sequences out of 15000+600000
  651736 words of font info for 106 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,20n,118p,11300b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0600.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0900.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on c:\Users\rothc\Documents\Latex_Laurens\Poly\Poly\ACF\Komplex\build\Protokoll.pdf (5 pages, 431349 bytes).
+<C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0600.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0900.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb><C:/Users/rothc/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfti1000.pfb>
+Output written on c:\Users\rothc\Documents\Latex_Laurens\Poly\Poly\ACF\Komplex\build\Protokoll.pdf (5 pages, 448660 bytes).
 PDF statistics:
- 155 PDF objects out of 1000 (max. 8388607)
- 13 named destinations out of 1000 (max. 500000)
- 65 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 163 PDF objects out of 1000 (max. 8388607)
+ 14 named destinations out of 1000 (max. 500000)
+ 70 words of extra memory for PDF output out of 10000 (max. 10000000)
 

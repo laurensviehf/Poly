@@ -539,7 +539,6 @@ INPUT .\Bilder\RGL.png
 INPUT .\Bilder\RGL.png
 INPUT .\Bilder\RGL.png
 INPUT .\Bilder\RGL.png
-INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0900.tfm
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecti1000.tfm
 INPUT .\Bilder\Mechanismus1.png
 INPUT .\Bilder\Mechanismus1.png
@@ -548,6 +547,7 @@ INPUT .\Bilder\Mechanismus1.png
 INPUT .\Bilder\Mechanismus1.png
 INPUT .\Bilder\Mechanismus1.png
 INPUT .\Bilder\Mechanismus1.png
+INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0900.tfm
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecsl1000.tfm
 INPUT .\Bilder\Mechanismus2.png
 INPUT .\Bilder\Mechanismus2.png
@@ -557,6 +557,13 @@ INPUT .\Bilder\Mechanismus2.png
 INPUT .\Bilder\Mechanismus2.png
 INPUT .\Bilder\Mechanismus2.png
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\tcrm1000.tfm
+INPUT .\Bilder\DC.png
+INPUT .\Bilder\DC.png
+INPUT .\Bilder\DC.png
+INPUT .\Bilder\DC.png
+INPUT .\Bilder\DC.png
+INPUT .\Bilder\DC.png
+INPUT .\Bilder\DC.png
 INPUT .\NMR\FRLV_001_dppf1.pdf
 INPUT .\NMR\FRLV_001_dppf1.pdf
 INPUT .\NMR\FRLV_001_dppf1.pdf
@@ -593,6 +600,8 @@ INPUT c:\Users\rothc\Documents\Latex_Laurens\Poly\Poly\ACF\Komplex\build\Protoko
 OUTPUT c:\Users\rothc\Documents\Latex_Laurens\Poly\Poly\ACF\Komplex\build\Protokoll.run.xml
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
+INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi7.pfb
+INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi7.pfb
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi9.pfb
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi9.pfb
 INPUT C:\Users\rothc\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
