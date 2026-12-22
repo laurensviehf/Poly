@@ -16,5 +16,225 @@
   {}
 \endgroup
 
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{khobragade_acceptor-substituted_2012}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=360adb890bcc51c5453a5d8ac15c9761}{%
+           family={Khobragade},
+           familyi={K\bibinitperiod},
+           given={Dushant\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=4e381ad54495a3d7a6c1f2be157abd92}{%
+           family={Mahamulkar},
+           familyi={M\bibinitperiod},
+           given={Shraddha\bibnamedelima G.},
+           giveni={S\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=619a1e5cfde96399036010296f697bba}{%
+           family={Pospíšil},
+           familyi={P\bibinitperiod},
+           given={Lubomír},
+           giveni={L\bibinitperiod}}}%
+        {{hash=d21cd886865d07f1fdc9d6a5949a8d77}{%
+           family={Císařová},
+           familyi={C\bibinitperiod},
+           given={Ivana},
+           giveni={I\bibinitperiod}}}%
+        {{hash=db684ec4d745fe83286a081e59d4317b}{%
+           family={Rulíšek},
+           familyi={R\bibinitperiod},
+           given={Lubomír},
+           giveni={L\bibinitperiod}}}%
+        {{hash=ebecfcd285490affdb43c7079361f374}{%
+           family={Jahn},
+           familyi={J\bibinitperiod},
+           given={Ullrich},
+           giveni={U\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{564a7280f5c7e87522c5176b9d373ba6}
+      \strng{fullhash}{045621bbe7f86594c769ce1bd11971d1}
+      \strng{fullhashraw}{045621bbe7f86594c769ce1bd11971d1}
+      \strng{bibnamehash}{045621bbe7f86594c769ce1bd11971d1}
+      \strng{authorbibnamehash}{045621bbe7f86594c769ce1bd11971d1}
+      \strng{authornamehash}{564a7280f5c7e87522c5176b9d373ba6}
+      \strng{authorfullhash}{045621bbe7f86594c769ce1bd11971d1}
+      \strng{authorfullhashraw}{045621bbe7f86594c769ce1bd11971d1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{A series of mono- and 1,1′-diheteroatom-substituted ferrocene derivatives as well as acylated ferrocenes was prepared efficiently by a unified strategy that consists of selective mono- and 1,1′-dilithiation reactions and subsequent coupling with carbon, phosphorus, sulfur and halogen electrophiles. Chemical oxidation of the ferrocene derivatives by benzoquinone, 2,3-dichloro-5,6-dicyanobenzoquinone, AgPF6, or 2,2,6,6-tetramethyl-1-oxopiperidinium hexafluorophosphate provided the corresponding ferrocenium salts. The redox potentials of the synthesized ferrocenes were determined by cyclic voltammetry, and it was observed that all new ferrocenium salts have stronger oxidizing properties than standard ferrocenium hexafluorophosphate. An initial application of selected derivatives in an oxidative bicyclization revealed that they mediate the transformation under considerably milder conditions than ferrocenium hexafluorophosphate. Quantum chemical calculations of the reduction potentials of the substituted ferrocenium ions were carried out by using a standard thermodynamic cycle that involved the gas-phase energetics and solvation energies of the contributing species. A remarkable agreement between theory and experiment was found: the mean average deviation amounted to only 0.030 V and the maximum deviation to 0.1 V. This enabled the analysis of various physical contributions to the computed reduction potentials of these ferrocene derivatives, thereby providing insight into their electronic structure and physicochemical properties.}
+      \field{issn}{1521-3765}
+      \field{journaltitle}{Chemistry – A European Journal}
+      \field{number}{39}
+      \field{shorttitle}{Acceptor-{Substituted} {Ferrocenium} {Salts} as {Strong}, {Single}-{Electron} {Oxidants}}
+      \field{title}{Acceptor-{Substituted} {Ferrocenium} {Salts} as {Strong}, {Single}-{Electron} {Oxidants}: {Synthesis}, {Electrochemistry}, {Theoretical} {Investigations}, and {Initial} {Synthetic} {Application}}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{18}
+      \field{year}{2012}
+      \field{urldateera}{ce}
+      \field{pages}{12267\bibrangedash 12277}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1002/chem.201201499
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\PXWGSSIA\\Khobragade et al. - 2012 - Acceptor-Substituted Ferrocenium Salts as Strong, Single-Electron Oxidants Synthesis, Electrochemis.pdf:application/pdf;Snapshot:C\:\\Users\\rothf\\Zotero\\storage\\84D9SAS7\\chem.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/chem.201201499
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/chem.201201499
+      \endverb
+      \keyw{cyclic voltammetry,lactones,metallocenes,oxidation,redox chemistry}
+    \endentry
+    \entry{butler_structure_1985}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=0abaf04a1b34e6275ad4ff0a15af0e1f}{%
+           family={Butler},
+           familyi={B\bibinitperiod},
+           given={Ian\bibnamedelima R.},
+           giveni={I\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=77a648c45673931ed46f2c25a2db0e3e}{%
+           family={Cullen},
+           familyi={C\bibinitperiod},
+           given={William\bibnamedelima R.},
+           giveni={W\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=49732f319bd9a02135606812744784f2}{%
+           family={Ni},
+           familyi={N\bibinitperiod},
+           given={Jijin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=8392f43c5b64ac9e4dfe817ff7c72756}{%
+           family={Rettig},
+           familyi={R\bibinitperiod},
+           given={Stephen\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {American Chemical Society}%
+      }
+      \strng{namehash}{f3e50d3fbe122d9bc16f26b200c4b770}
+      \strng{fullhash}{c42d30cdd3504b785b32baca4fd88a4b}
+      \strng{fullhashraw}{c42d30cdd3504b785b32baca4fd88a4b}
+      \strng{bibnamehash}{c42d30cdd3504b785b32baca4fd88a4b}
+      \strng{authorbibnamehash}{c42d30cdd3504b785b32baca4fd88a4b}
+      \strng{authornamehash}{f3e50d3fbe122d9bc16f26b200c4b770}
+      \strng{authorfullhash}{c42d30cdd3504b785b32baca4fd88a4b}
+      \strng{authorfullhashraw}{c42d30cdd3504b785b32baca4fd88a4b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Ian R. Butler, William R. Cullen, Jijin Ni, Stephen J. Rettig; The structure of the 3:2 adduct of 1,1'-dilithioferrocene with tetramethylethylenediamine, O}
+      \field{issn}{0276-7333}
+      \field{journaltitle}{Organometallics}
+      \field{month}{12}
+      \field{number}{12}
+      \field{shorttitle}{The structure of the 3}
+      \field{title}{The structure of the 3:2 adduct of 1,1'-dilithioferrocene with tetramethylethylenediamine}
+      \field{urlday}{21}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{volume}{4}
+      \field{year}{1985}
+      \field{urldateera}{ce}
+      \field{pages}{2196\bibrangedash 2201}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1021/om00131a023
+      \endverb
+      \verb{urlraw}
+      \verb https://dx.doi.org/10.1021/om00131a023
+      \endverb
+      \verb{url}
+      \verb https://dx.doi.org/10.1021/om00131a023
+      \endverb
+    \endentry
+    \entry{bishop_symmetrically_1971}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=9fec9217e31d8af6a72bf4d08f1551aa}{%
+           family={Bishop},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=e0beacc4a883679466ce9af45e48a18b}{%
+           family={Davison},
+           familyi={D\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0e74f858092c925012b55029377467b9}{%
+           family={Katcher},
+           familyi={K\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=7b0d2b11b0f3f64a6a32710b2bdb4495}{%
+           family={Lichtenberg},
+           familyi={L\bibinitperiod},
+           given={D.\bibnamedelimi W.},
+           giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=42f3e45849e924ea681ab68c66a4f3a6}{%
+           family={Merrill},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi E.},
+           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=ed381e188720f530cd46f14ece725278}{%
+           family={Smart},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5b03966ed92e51a3cb15f6a29bb97cd0}
+      \strng{fullhash}{e850b6770b2228702d0afd2af7b12fdf}
+      \strng{fullhashraw}{e850b6770b2228702d0afd2af7b12fdf}
+      \strng{bibnamehash}{e850b6770b2228702d0afd2af7b12fdf}
+      \strng{authorbibnamehash}{e850b6770b2228702d0afd2af7b12fdf}
+      \strng{authornamehash}{5b03966ed92e51a3cb15f6a29bb97cd0}
+      \strng{authorfullhash}{e850b6770b2228702d0afd2af7b12fdf}
+      \strng{authorfullhashraw}{e850b6770b2228702d0afd2af7b12fdf}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Solutions of n-butyllithium and N,N,N′,N′-tetramethylethylenediamine (TMEDA) readily dilithiate ferrocene in high yields. The 1,1′-dilithioferrocene can be used in situ, or when isolated as the pyrophoric adduct [(C5H4Li)2Fe]·TMEDA, to prepare the following complexes in high yields: ferrocene-1,1′-bis(dimethylarsine) (Fdma), ferrocene-1,1′-bis(diphenylarsine) (Fdpa), ferrocene-1,1′-bis(dimethylphosphine) (Fdmp), ferrocene-1,1′-bis(diphenylphosphine) (Fdpp). Elemental sulfur reacts with solutions of dilithioferrocene in refluxing glyme to give 1,2,3-trithia-[3]ferrocenophane. This can be converted quantitatively to ferrocene-1,1′-dithiol(Fdt) by reduction with lithium aluminum hydride.}
+      \field{issn}{0022-328X}
+      \field{journaltitle}{Journal of Organometallic Chemistry}
+      \field{month}{3}
+      \field{number}{2}
+      \field{shorttitle}{Symmetrically disubstituted ferrocenes}
+      \field{title}{Symmetrically disubstituted ferrocenes: {I}. {The} synthesis of potential bidentate ligands}
+      \field{urlday}{28}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{27}
+      \field{year}{1971}
+      \field{urldateera}{ce}
+      \field{pages}{241\bibrangedash 249}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1016/S0022-328X(00)80571-9
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\Y6MQI7N6\\Bishop et al. - 1971 - Symmetrically disubstituted ferrocenes I. The synthesis of potential bidentate ligands.pdf:application/pdf;ScienceDirect Snapshot:C\:\\Users\\rothf\\Zotero\\storage\\HXBJBT7H\\S0022328X00805719.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0022328X00805719
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0022328X00805719
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
 \endinput
 
