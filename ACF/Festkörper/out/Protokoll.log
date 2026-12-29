@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  29 DEC 2026 15:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  29 DEC 2026 15:34
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1679,7 +1679,10 @@ Package chemmacros Info: Using float defining method `float'.
 
 \@float@every@scheme=\toks53
 \c@scheme=\count531
- (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
+ (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux
+Package babel Info: 'ngerman' activates 'german' shorthands.
+(babel)             Reported on input line 14.
+)
 \openout1 = `Protokoll.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 69.
@@ -1706,8 +1709,6 @@ LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 69
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
 LaTeX Font Info:    ... okay on input line 69.
-Package babel Info: 'ngerman' activates 'german' shorthands.
-(babel)             Reported on input line 69.
  (C:\Users\rothf\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count532
@@ -1830,8 +1831,7 @@ File: uesvect.fd
 Non-PDF special ignored!
 <special> header=psfrag.pro
 
-{C:/Users/rothf/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
-No file Protokoll.toc.
+{C:/Users/rothf/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-t1.enc}] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.toc)
 \tf@toc=\write6
 \openout6 = `Protokoll.toc'.
 
@@ -1840,28 +1840,31 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 <to be read again> 
                    \relax 
 l.102 \newpage
-               [1] (Theorie.tex) (Durchführung.tex) (Auswertung.tex) (Fehlerbetrachtung.tex)
+               [1] (Theorie.tex) (Durchführung.tex) (Diskussion.tex) (Zusammenfassung.tex)
 
-! LaTeX Error: File `Zusammenfassung.tex' not found.
+LaTeX Warning: Empty bibliography on input line 118.
 
-Type X to quit or <RETURN> to proceed,
-or enter new name. (Default extension: tex)
+[2] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+Package logreq Info: Writing requests to 'Protokoll.run.xml'.
+\openout1 = `Protokoll.run.xml'.
 
-Enter file name: 
-c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex:117: Emergency stop.
-<read *> 
-         
-l.117 \input{Zusammenfassung.tex}
-                                 ^^M
-*** (cannot \read from terminal in nonstop modes)
-
- 
+ ) 
 Here is how much of TeX's memory you used:
- 58134 strings out of 467867
- 1388446 string characters out of 5418334
- 2395813 words of memory out of 5000000
- 86238 multiletter control sequences out of 15000+600000
- 640591 words of font info for 75 fonts, out of 8000000 for 9000
+ 58162 strings out of 467867
+ 1389578 string characters out of 5418334
+ 2395870 words of memory out of 5000000
+ 86254 multiletter control sequences out of 15000+600000
+ 641410 words of font info for 76 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
- 108i,8n,118p,11315b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex:117:  ==> Fatal error occurred, no output PDF file produced!
+ 108i,19n,118p,11315b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb>
+Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (3 pages, 95471 bytes).
+PDF statistics:
+ 70 PDF objects out of 1000 (max. 8388607)
+ 7 named destinations out of 1000 (max. 500000)
+ 45 words of extra memory for PDF output out of 10000 (max. 10000000)
+
