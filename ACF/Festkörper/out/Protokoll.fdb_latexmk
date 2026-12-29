@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber out/Protokoll"] 0 "out/Protokoll.bcf" "out/Protokoll.bbl" "out/Protokoll" 1798554846.77094 0
+["biber out/Protokoll"] 0 "out/Protokoll.bcf" "out/Protokoll.bbl" "out/Protokoll" 1798566080.57729 0
   "Emulsion.bib" 0 -1 0 ""
   "out/Protokoll.bcf" 0 -1 0 "pdflatex"
   (generated)
   "out/Protokoll.bbl"
   "out/Protokoll.blg"
   (rewritten before read)
-["pdflatex"] 1798554842.34292 "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" "out/Protokoll.pdf" "Protokoll" 1798554846.77208 0
+["pdflatex"] 1798566076.37456 "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" "out/Protokoll.pdf" "Protokoll" 1798566080.57839 0
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1785685432 308388 8beece5af3623a89c1be269418f6dfed ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/tfm/public/esvect/vect10.tfm" 1773159000 372 07da2e555f4c8dac959d0bb59cacb4dc ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/tfm/public/esvect/vect5.tfm" 1773159002 372 28e18d88a38be26cb20dc1302f0fdc04 ""
@@ -15,11 +15,14 @@
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1001775420 2971 def0b6c1f0b107b3b936def894055589 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx1000.tfm" 993061956 3200 328792ff19833a39406f06fa0555a6dc ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx1728.tfm" 993061962 3204 d35cb76836b6cb4ed404dd64a550530d ""
+  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm0500.tfm" 993062114 3160 7643a152c0e9200a0a8161b2bb3a452d ""
+  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm0700.tfm" 993062116 3168 c739b83da3134ef1007979877c1089cf ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1000.tfm" 993062122 3148 7e594c8240c71e432203f65ab5f95a51 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1728.tfm" 993062128 3168 11457c8185ce67fb79662ba8b03d6db1 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecsl1000.tfm" 993062192 3372 8bafd4fa1c46df00fc8030740806e3ce ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecss1000.tfm" 993062234 3140 7eb06dfefee71119860002af13820d26 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecsx1000.tfm" 993062274 3132 8f6a92c0d7398c5da4b953b5b8578281 ""
+  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecsx1200.tfm" 993062276 3180 599b3b5297559680c761cb378da37988 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecsx1440.tfm" 993062278 3184 a2316cf01357d42f7e6290f93e150975 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmbsy5.tfm" 1233951848 1120 1e8878807317373affa7f7bba4cf2f6a ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmbsy7.tfm" 1233951848 1120 7f9f170e8aa57527ad6c49feafd45d54 ""
@@ -46,8 +49,10 @@
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmr10.tfm" 1136765053 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb" 1215618300 145408 bcd327f112f643a875638eafb48d1d8b ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb" 1215618300 139826 3796482349bae544f13f54da58f9706d ""
+  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb" 1215618300 154599 111aa29c1b43dc5b4a8516224bf12bac ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb" 1215618300 138258 6525c253f16cededa14c7fd0da7f67b2 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb" 1215618300 149078 529fb70b4eae6159fa47b6d68887e5ed ""
+  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1200.pfb" 1215618300 148436 6a185415b8a1b77c58fee2272f3574e2 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb" 1215618300 148301 1e3d992f26050f6b4fb0fd3d5094d854 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mkii" 1580390158 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/generic/babel/babel.sty" 1771089191 147019 f2ca437186bfeb562e1066ad59426a04 ""
@@ -297,14 +302,15 @@
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/xfrac/xfrac.sty" 1718270407 14945 a207ee7fd6b8cf6d82afb367c583ddd3 ""
   "Diskussion.tex" 1798554526 0 d41d8cd98f00b204e9800998ecf8427e ""
   "Durchführung.tex" 1798554493 0 d41d8cd98f00b204e9800998ecf8427e ""
-  "Protokoll.tex" 1798554843 3117 f6be64058f9d6053f4f785db7707a537 ""
-  "Theorie.tex" 1798554400 0 d41d8cd98f00b204e9800998ecf8427e ""
+  "Einleitung.tex" 1798555631 0 d41d8cd98f00b204e9800998ecf8427e ""
+  "Protokoll.tex" 1798555631 3165 5eaa61c359ebd0f3deb236bc7a5685c2 ""
+  "Theorie.tex" 1798566071 1434 7c6c15aa80b9f5adf07140a66b9c4f56 ""
   "Zusammenfassung.tex" 1798554612 0 d41d8cd98f00b204e9800998ecf8427e ""
-  "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" 1798554843 3117 f6be64058f9d6053f4f785db7707a537 ""
-  "out/Protokoll.aux" 1798554846 1905 5a62008fa84e59ac954a1c3477db08e1 "pdflatex"
+  "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" 1798555631 3165 5eaa61c359ebd0f3deb236bc7a5685c2 ""
+  "out/Protokoll.aux" 1798566079 3822 5c72d36f7c81647d890937cfc0ad8846 "pdflatex"
   "out/Protokoll.bbl" 0 -1 0 "biber out/Protokoll"
-  "out/Protokoll.run.xml" 1798554846 2477 e8ae38870723c56c2fb1ace9a4d9dc81 "pdflatex"
-  "out/Protokoll.toc" 1798554846 364 0774010489979962194ffc20fd4ce3cd "pdflatex"
+  "out/Protokoll.run.xml" 1798566079 2477 e8ae38870723c56c2fb1ace9a4d9dc81 "pdflatex"
+  "out/Protokoll.toc" 1798566079 716 25b0687df67b38d64a84aa241ee80ef0 "pdflatex"
   (generated)
   "out/Protokoll.aux"
   "out/Protokoll.bcf"
