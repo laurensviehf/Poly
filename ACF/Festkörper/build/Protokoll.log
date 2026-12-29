@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.4.16)  21 DEC 2026 11:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.4.16)  29 DEC 2026 15:32
 entering extended mode
  \write18 enabled.
  file:line:error style messages enabled.
@@ -1828,9 +1828,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 <to be read again> 
                    \relax 
 l.102 \newpage
-               [1]
+               [1] (./Theorie.tex) (./Durchführung.tex) (./Auswertung.tex) (./Fehlerbetrachtung.tex) (./Zusammenfassung.tex)
 
-LaTeX Warning: Empty bibliography on input line 124.
+LaTeX Warning: Empty bibliography on input line 121.
 
 [2] (build/Protokoll.aux)
  ***********
@@ -1844,15 +1844,15 @@ Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 57788 strings out of 474103
- 1370190 string characters out of 5747481
+ 57818 strings out of 474103
+ 1370797 string characters out of 5747481
  2369800 words of memory out of 5000000
- 79364 multiletter control sequences out of 15000+600000
+ 79379 multiletter control sequences out of 15000+600000
  570658 words of font info for 70 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,19n,107p,10985b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on build/Protokoll.pdf (3 pages, 89622 bytes).
+Output written on build/Protokoll.pdf (3 pages, 89428 bytes).
 PDF statistics:
  78 PDF objects out of 1000 (max. 8388607)
  62 compressed objects within 1 object stream
