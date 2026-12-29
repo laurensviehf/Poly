@@ -1,7 +1,10 @@
 \babel@toc {ngerman}{}\relax 
 \contentsline {section}{\numberline {1}Theorie}{2}{section.1}%
 \contentsline {section}{\numberline {2}Durchführung}{2}{section.2}%
-\contentsline {section}{\numberline {3}Auswertung}{2}{section.3}%
-\contentsline {section}{\numberline {4}Fehlerbetrachtung}{2}{section.4}%
-\contentsline {section}{\numberline {5}Spektren}{2}{section.5}%
+\contentsline {subsection}{\numberline {2.1}Vanadiumselenid}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Vanadiumdiselenid}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Komposit}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Durchführung des Interkalationsversuchs von \ch {VSe2}}{2}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Diskussion}{2}{section.3}%
+\contentsline {section}{\numberline {4}Zusammenfassung}{2}{section.4}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
