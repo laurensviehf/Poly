@@ -1847,11 +1847,24 @@ LaTeX Warning: Reference `fig:KristallVSe' on page 2 undefined on input line 4.
 
 LaTeX Warning: Reference `fig:KristallVSe2' on page 2 undefined on input line 17.
 
-) (Durchführung.tex) (Diskussion.tex) (Zusammenfassung.tex)
+) (Durchführung.tex
+
+LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
+
+
+LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
+
+Missing character: There is no � in font cmr10!
+
+Underfull \hbox (badness 1552) in paragraph at lines 15--17
+\T1/cmr/m/n/10 In ei-nem Schraub-de-ckel-glas wur-de un-ter Stick-stoff Car-bon Black ($\OT1/cmr/m/n/10 382$$[]$\T1/cmr/m/n/10 ) und PVDF
+ []
+
+) [2] (Diskussion.tex) (Zusammenfassung.tex)
 
 LaTeX Warning: Empty bibliography on input line 121.
 
-[2] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
+[3] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -1865,17 +1878,17 @@ Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 58197 strings out of 467867
- 1390404 string characters out of 5418334
- 2397882 words of memory out of 5000000
- 86279 multiletter control sequences out of 15000+600000
- 643715 words of font info for 79 fonts, out of 8000000 for 9000
+ 58267 strings out of 467867
+ 1391140 string characters out of 5418334
+ 2404882 words of memory out of 5000000
+ 86324 multiletter control sequences out of 15000+600000
+ 654952 words of font info for 118 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,19n,118p,11315b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1200.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (3 pages, 126333 bytes).
+<C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx0800.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1200.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb>
+Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (4 pages, 165110 bytes).
 PDF statistics:
- 100 PDF objects out of 1000 (max. 8388607)
- 11 named destinations out of 1000 (max. 500000)
- 77 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 140 PDF objects out of 1000 (max. 8388607)
+ 16 named destinations out of 1000 (max. 500000)
+ 109 words of extra memory for PDF output out of 10000 (max. 10000000)
 
