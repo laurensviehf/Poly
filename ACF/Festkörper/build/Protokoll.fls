@@ -549,12 +549,9 @@ INPUT Theorie.tex
 INPUT ./Durchführung.tex
 INPUT ./Durchführung.tex
 INPUT Durchführung.tex
-INPUT ./Auswertung.tex
-INPUT ./Auswertung.tex
-INPUT Auswertung.tex
-INPUT ./Fehlerbetrachtung.tex
-INPUT ./Fehlerbetrachtung.tex
-INPUT Fehlerbetrachtung.tex
+INPUT ./Diskussion.tex
+INPUT ./Diskussion.tex
+INPUT Diskussion.tex
 INPUT ./Zusammenfassung.tex
 INPUT ./Zusammenfassung.tex
 INPUT Zusammenfassung.tex
