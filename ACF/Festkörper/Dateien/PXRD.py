@@ -62,7 +62,7 @@ def plot_pxrd(label: str, path: Path, output_path: Path, color: str) -> None:
     fig.savefig(output_path, dpi=300)
 
 
-plot_pxrd("VSe", files["VSe"], output_dir / "pxrd_vse.png", color="tab:blue")
-plot_pxrd("VSe₂", files["VSe2"], output_dir / "pxrd_vse2.png", color="tab:orange")
+plot_pxrd("VSe", files["VSe"], output_dir / "pxrd_vse.png", color="darkblue")
+plot_pxrd("VSe₂", files["VSe2"], output_dir / "pxrd_vse2.png", color="red")
 
 plt.show()
