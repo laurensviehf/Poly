@@ -3,14 +3,17 @@
 \contentsline {section}{\numberline {2}Theorie}{2}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Struktur von Vanadiumselenid}{2}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Struktur von Vanadiumdiselenid}{2}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Elektrochemische Interkalation}{2}{subsection.2.3}%
-\contentsline {section}{\numberline {3}Durchführung}{3}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Vanadiumselenid}{3}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Vanadiumdiselenid}{3}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Komposit}{3}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Durchführung des Interkalationsversuchs von \ch {VSe2}}{3}{subsection.3.4}%
-\contentsline {section}{\numberline {4}Diskussion}{3}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Vanadiumselenid}{3}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Vanadiumdiselenid}{5}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Zusammenfassung}{6}{section.5}%
+\contentsline {subsection}{\numberline {2.3}Elektrochemische Interkalation}{3}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Durchführung}{4}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Vanadiumselenid}{4}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Vanadiumdiselenid}{4}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Komposit}{4}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Durchführung des Interkalationsversuchs von \ch {VSe2}}{4}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Diskussion}{4}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Vanadiumselenid}{4}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Kristallografie}{4}{subsubsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.2}Vanadiumdiselenid}{6}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Kristallografie}{6}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Elektrochemie}{7}{subsubsection.4.2.2}%
+\contentsline {section}{\numberline {5}Zusammenfassung}{7}{section.5}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

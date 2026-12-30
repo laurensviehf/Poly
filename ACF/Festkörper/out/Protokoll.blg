@@ -1,19 +1,19 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'out/Protokoll.blg'
-[102] biber-MSWIN64:342> INFO - === 
-[144] Biber.pm:421> INFO - Reading 'out/Protokoll.bcf'
-[247] Biber.pm:1002> INFO - Found 4 citekeys in bib section 0
-[259] Biber.pm:4487> INFO - Processing section 0
-[268] Biber.pm:4678> INFO - Looking for bibtex file 'Festkörper.bib' for section 0
-[311] bibtex.pm:1713> INFO - LaTeX decoding ...
-[321] bibtex.pm:1519> INFO - Found BibTeX data source 'Festkörper.bib'
-[373] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[373] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[374] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
-[374] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
-[380] bbl.pm:676> INFO - Writing 'out/Protokoll.bbl' with encoding 'UTF-8'
-[382] bbl.pm:779> INFO - Output to out/Protokoll.bbl
-[382] Biber.pm:132> WARN - ISBN '978-3-8351-0107-4 978-3-8351-9043-6' in entry 'muller_anorganische_2006' is invalid - run biber with '--validate_datamodel' for details.
-[382] Biber.pm:132> WARN - ISBN '978-3-658-09411-9 978-3-658-09412-6' in entry 'massa_kristallstrukturbestimmung_2015' is invalid - run biber with '--validate_datamodel' for details.
-[382] Biber.pm:132> WARN - I didn't find a database entry for 'xx' (section 0)
-[382] Biber.pm:134> INFO - WARNINGS: 3
+[99] biber-MSWIN64:342> INFO - === 
+[134] Biber.pm:421> INFO - Reading 'out/Protokoll.bcf'
+[233] Biber.pm:1002> INFO - Found 5 citekeys in bib section 0
+[247] Biber.pm:4487> INFO - Processing section 0
+[257] Biber.pm:4678> INFO - Looking for bibtex file 'Festkörper.bib' for section 0
+[303] bibtex.pm:1713> INFO - LaTeX decoding ...
+[315] bibtex.pm:1519> INFO - Found BibTeX data source 'Festkörper.bib'
+[372] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[372] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[372] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
+[372] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[381] bbl.pm:676> INFO - Writing 'out/Protokoll.bbl' with encoding 'UTF-8'
+[383] bbl.pm:779> INFO - Output to out/Protokoll.bbl
+[383] Biber.pm:132> WARN - ISBN '978-3-8351-0107-4 978-3-8351-9043-6' in entry 'muller_anorganische_2006' is invalid - run biber with '--validate_datamodel' for details.
+[383] Biber.pm:132> WARN - ISBN '978-3-658-09411-9 978-3-658-09412-6' in entry 'massa_kristallstrukturbestimmung_2015' is invalid - run biber with '--validate_datamodel' for details.
+[383] Biber.pm:132> WARN - I didn't find a database entry for 'xx' (section 0)
+[383] Biber.pm:134> INFO - WARNINGS: 3

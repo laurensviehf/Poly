@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  30 DEC 2026 17:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  30 DEC 2026 17:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1874,24 +1874,22 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 <to be read again> 
                    \relax 
 l.103 \newpage
-               [1] (Einleitung.tex
+               [1] (Einleitung.tex) (Theorie.tex
 
-LaTeX Warning: Citation 'xx' on page 2 undefined on input line 3.
+LaTeX Warning: Citation 'xx' on page 2 undefined on input line 4.
 
-) (Theorie.tex
-
-LaTeX Warning: Reference `fig:KristallVSe' on page 2 undefined on input line 4.
-
-
-LaTeX Warning: Reference `fig:KristallVSe2' on page 2 undefined on input line 17.
-
-
-LaTeX Warning: Citation 'xx' on page 2 undefined on input line 33.
-
-
-LaTeX Warning: Citation 'xx' on page 2 undefined on input line 46.
-
-) [2] (Durchführung.tex
+<Bilder/ICSD_CollCode169871.png, id=56, 775.89874pt x 512.91624pt>
+File: Bilder/ICSD_CollCode169871.png Graphic file (type png)
+<use Bilder/ICSD_CollCode169871.png>
+Package pdftex.def Info: Bilder/ICSD_CollCode169871.png  used on input line 8.
+(pdftex.def)             Requested size: 418.25368pt x 276.49323pt.
+[2 <./Bilder/ICSD_CollCode169871.png>]
+<Bilder/ICSD_CollCode86520.png, id=72, 775.89874pt x 512.91624pt>
+File: Bilder/ICSD_CollCode86520.png Graphic file (type png)
+<use Bilder/ICSD_CollCode86520.png>
+Package pdftex.def Info: Bilder/ICSD_CollCode86520.png  used on input line 22.
+(pdftex.def)             Requested size: 418.25368pt x 276.49323pt.
+) [3 <./Bilder/ICSD_CollCode86520.png>] (Durchführung.tex
 
 LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
 
@@ -1905,51 +1903,49 @@ Underfull \hbox (badness 1552) in paragraph at lines 15--17
  []
 
 ) (Diskussion.tex
-<Dateien/PXRD/Graphen/pxrd_vse.png, id=62, 722.7pt x 397.485pt>
+<Dateien/PXRD/Graphen/pxrd_vse.png, id=90, 722.7pt x 375.804pt>
 File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
 <use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 7.
-(pdftex.def)             Requested size: 418.25368pt x 230.03806pt.
- [3]
-<Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png, id=71, 722.7pt x 397.485pt>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 9.
+(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
+ [4]
+<Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png, id=99, 722.7pt x 397.485pt>
 File: Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png Graphic file (type png)
 <use Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png  used on input line 16.
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png  used on input line 18.
 (pdftex.def)             Requested size: 418.25368pt x 230.03806pt.
- [4{C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./Dateien/PXRD/Graphen/pxrd_vse.png> <./Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png>]
-File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
-<use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 33.
+ [5{C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./Dateien/PXRD/Graphen/pxrd_vse.png> <./Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png>]
+<Dateien/PXRD/Graphen/pxrd_vse2.png, id=113, 722.7pt x 375.804pt>
+File: Dateien/PXRD/Graphen/pxrd_vse2.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse2.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse2.png  used on input line 37.
+(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
+<Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png, id=115, 722.7pt x 397.485pt>
+File: Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png  used on input line 46.
 (pdftex.def)             Requested size: 418.25368pt x 230.03806pt.
-File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
-<use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 42.
-(pdftex.def)             Requested size: 418.25368pt x 230.03806pt.
- [5]) (Zusammenfassung.tex) [6] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
+ [6 <./Dateien/PXRD/Graphen/pxrd_vse2.png>]) (Zusammenfassung.tex) [7 <./Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png>] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 \openout1 = `Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 59012 strings out of 467867
- 1410764 string characters out of 5418334
- 2429807 words of memory out of 5000000
- 87037 multiletter control sequences out of 15000+600000
+ 59073 strings out of 467867
+ 1412972 string characters out of 5418334
+ 2428094 words of memory out of 5000000
+ 87091 multiletter control sequences out of 15000+600000
  661062 words of font info for 134 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,20n,118p,11315b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0600.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0900.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx0800.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1200.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (7 pages, 753804 bytes).
+Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (8 pages, 1492216 bytes).
 PDF statistics:
- 233 PDF objects out of 1000 (max. 8388607)
- 29 named destinations out of 1000 (max. 500000)
- 135 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 272 PDF objects out of 1000 (max. 8388607)
+ 36 named destinations out of 1000 (max. 500000)
+ 179 words of extra memory for PDF output out of 10000 (max. 10000000)
 

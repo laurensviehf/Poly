@@ -1,12 +1,14 @@
 # Fdb version 4
-["biber out/Protokoll"] 1798649110.70098 "out/Protokoll.bcf" "out/Protokoll.bbl" "out/Protokoll" 1798649128.48791 0
+["biber out/Protokoll"] 1798649926.24392 "out/Protokoll.bcf" "out/Protokoll.bbl" "out/Protokoll" 1798649940.71544 0
   "Festkörper.bib" 1798649039 4744 86133833241dd6b9b26fcd8b4cc37204 ""
-  "out/Protokoll.bcf" 1798649127 108834 fad872750789392e172070e1caf25ee7 "pdflatex"
+  "out/Protokoll.bcf" 1798649940 109326 860346212a9346a4c11cc7a895a05c5c "pdflatex"
   (generated)
   "out/Protokoll.bbl"
   "out/Protokoll.blg"
   (rewritten before read)
-["pdflatex"] 1798649123.27864 "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" "out/Protokoll.pdf" "Protokoll" 1798649128.48887 0
+["pdflatex"] 1798649934.54581 "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" "out/Protokoll.pdf" "Protokoll" 1798649940.71643 0
+  "Bilder/ICSD_CollCode169871.png" 1798645801 202409 a23020ae91195fa4e8c26de87b31eeb9 ""
+  "Bilder/ICSD_CollCode86520.png" 1798645801 187993 fa85589a68d7e878bcc9c04a5b73ffce ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1785685432 308388 8beece5af3623a89c1be269418f6dfed ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/tfm/public/esvect/vect10.tfm" 1773159000 372 07da2e555f4c8dac959d0bb59cacb4dc ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/tfm/public/esvect/vect5.tfm" 1773159002 372 28e18d88a38be26cb20dc1302f0fdc04 ""
@@ -347,19 +349,21 @@
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/was/upgreek.sty" 1665850770 5794 9054e31be15d93f1e6bd28cca2b6643f ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/xfrac/xfrac.sty" 1718270407 14945 a207ee7fd6b8cf6d82afb367c583ddd3 ""
-  "Dateien/PXRD/Graphen/pxrd_vse.png" 1798649098 181843 44de43f2321e5f66b3dbcdc49666b723 ""
-  "Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png" 1798645801 306183 02866852d4505c3b74aea9785d430a06 ""
-  "Diskussion.tex" 1798649080 3015 2ab43dfad99324bf51b91eb8ba1682f0 ""
+  "Dateien/PXRD/Graphen/pxrd_vse.png" 1798649136 158632 cb969857b4f8a6d4d3c1aa1e96c91811 ""
+  "Dateien/PXRD/Graphen/pxrd_vse2.png" 1798649136 115608 d789a88639b065c3f024646a8fbd51c0 ""
+  "Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png" 1798649136 176884 8a08efb7a192f7654ca1dc660c22b991 ""
+  "Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png" 1798649136 303714 7b38322136b2823a5c62417601c746f2 ""
+  "Diskussion.tex" 1798649491 3302 0080db0d87cbdb71e1a2f49fc3b58dc2 ""
   "Durchführung.tex" 1798566086 2068 0e285a04eae40aa1a9219277506ee1d1 ""
-  "Einleitung.tex" 1798640959 784 8ca4488b4e1359b59d039d60ba07c45a ""
-  "Protokoll.tex" 1798648886 3169 8f08ffc0515e2c273d5da094a7c4d3e0 ""
-  "Theorie.tex" 1798640632 3092 2da66e39f9fdd2cf4910737adbb787e0 ""
+  "Einleitung.tex" 1798649909 802 a9463b773bb320a0e6af82689f6de727 ""
+  "Protokoll.tex" 1798649210 3169 8f08ffc0515e2c273d5da094a7c4d3e0 ""
+  "Theorie.tex" 1798649884 3205 a47c34377852ee326decfba273e14ffe ""
   "Zusammenfassung.tex" 1798554612 0 d41d8cd98f00b204e9800998ecf8427e ""
-  "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" 1798648886 3169 8f08ffc0515e2c273d5da094a7c4d3e0 ""
-  "out/Protokoll.aux" 1798649127 9193 6ceea65c83b397e24292eabffdc2ce98 "pdflatex"
-  "out/Protokoll.bbl" 1798649112 6336 738b198e40f15a1b45528a0b11ffc447 "biber out/Protokoll"
-  "out/Protokoll.run.xml" 1798649127 2480 6ed7ec46712771e9a010dd2f6cc815df "pdflatex"
-  "out/Protokoll.toc" 1798649127 1239 e798d4d4bc5c5c0093ec9c191591d77f "pdflatex"
+  "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" 1798649210 3169 8f08ffc0515e2c273d5da094a7c4d3e0 ""
+  "out/Protokoll.aux" 1798649940 11730 8a713e683e18d1ea9e042be677196f2e "pdflatex"
+  "out/Protokoll.bbl" 1798649928 9568 e4be6cf22e9cb600926ad10c86488fce "biber out/Protokoll"
+  "out/Protokoll.run.xml" 1798649940 2480 6ed7ec46712771e9a010dd2f6cc815df "pdflatex"
+  "out/Protokoll.toc" 1798649940 1510 b8bb5b987685ca16d7dcb3740c02bd66 "pdflatex"
   (generated)
   "out/Protokoll.aux"
   "out/Protokoll.bcf"

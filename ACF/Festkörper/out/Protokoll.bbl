@@ -19,6 +19,61 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
+    \entry{kannen_alkaline_2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=01e36e09e8b82c409f66f5753bc52bdd}{%
+           family={Kannen},
+           familyi={K\bibinitperiod},
+           given={Bastian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=75d7341f1c23db67fd45ec17ebd4f234}{%
+           family={Rasche},
+           familyi={R\bibinitperiod},
+           given={Bertold},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{fullhash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{fullhashraw}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{bibnamehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authorbibnamehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authornamehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authorfullhash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authorfullhashraw}{407b5b8fecf60e4657313082ec5405c2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We report on the series of the alkali metal intercalates of VSe2 synthesised by electrochemical means in an aqueous environment. For all alkali metals we find water-conintercalated structures (stage I and stage II), of which only the sodium structure had been reported so far. The new structures are analyzed by powder X-ray diffraction and Rietveld refinement. Their (meta-)stability is investigated in terms of the open circuit potential, revealing the sensitivity towards oxygen. Except for the lithium intercalate these structures transform into water-free alkali metal intercalates under vacuum. In addition, scanning electron microscopy reveals the impact of different electrochemical intercalation techniques yielding different intercalation rates. This paves the way for future single crystal investigations.}
+      \field{issn}{1521-3749}
+      \field{journaltitle}{Zeitschrift für anorganische und allgemeine Chemie}
+      \field{number}{2}
+      \field{title}{Alkaline {Metal} {Intercalates} of {VSe2} by {Electrochemical} {Intercalation}}
+      \field{urlday}{28}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{650}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{e202300165}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1002/zaac.202300165
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\PZ74TJ9A\\Kannen und Rasche - 2024 - Alkaline Metal Intercalates of VSe2 by Electrochemical Intercalation.pdf:application/pdf;Snapshot:C\:\\Users\\rothf\\Zotero\\storage\\QD79YBXE\\zaac.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/zaac.202300165
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/zaac.202300165
+      \endverb
+      \keyw{alkaline metal intercalates,electrochemical intercalation,intercalation rate,transition metal chalcogenides,vanadium selenide}
+    \endentry
     \entry{icsd_2027-04-15_2024}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=1f1485797276d2af05f8df4349d38635}{%
@@ -36,8 +91,8 @@
       \strng{authornamehash}{1f1485797276d2af05f8df4349d38635}
       \strng{authorfullhash}{1f1485797276d2af05f8df4349d38635}
       \strng{authorfullhashraw}{1f1485797276d2af05f8df4349d38635}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{CoreTrustSeal certification}
@@ -84,8 +139,8 @@
       \strng{authornamehash}{1ab9b65be04ce773e865770c1219c8ba}
       \strng{authorfullhash}{1ab9b65be04ce773e865770c1219c8ba}
       \strng{authorfullhashraw}{1ab9b65be04ce773e865770c1219c8ba}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{isbn}{978-3-8351-0107-4 978-3-8351-9043-6}
@@ -134,8 +189,8 @@
       \strng{authornamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
       \strng{authorfullhash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
       \strng{authorfullhashraw}{3f8dabe11903d955a0ab19ff5b2c7e7f}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{isbn}{978-3-658-09411-9 978-3-658-09412-6}
