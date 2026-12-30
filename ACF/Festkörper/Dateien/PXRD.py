@@ -2,19 +2,59 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-# Pfade zu den PXRD-Datendateien
-files = {
-    "VSe": Path(
-        r"D:\Dokumente\Uni laptop\Chemie\Poly\ACF\Festkörper\Dateien\PXRD\AC3_2026_B01_FelixLaurens_VSe_sum.xy"
-    ),
-    "VSe2": Path(
-        r"D:\Dokumente\Uni laptop\Chemie\Poly\ACF\Festkörper\Dateien\PXRD\AC3_2026_B01_FelixLaurens_VSe2_sum.xy"
-    ),
-}
+# LaTeX-typische Schriftart (Computer Modern / Serif) ohne externe TeX-Installation
+plt.rcParams.update({
+    "font.family": "serif",
+    "font.serif": ["Computer Modern Roman", "CMU Serif", "DejaVu Serif"],
+    "mathtext.fontset": "cm",
+})
 
-# Zielordner für die gespeicherten Graphen (relativ zum PXRD-Ordner)
-output_dir = files["VSe"].parent / "Graphen"
+# Ordner des Skripts (mit Fallback auf den PXRD-Unterordner)
+base_dir = Path(__file__).resolve().parent
+data_dir = base_dir / "PXRD" if (base_dir / "PXRD").is_dir() else base_dir
+
+output_dir = data_dir / "Graphen"
 output_dir.mkdir(parents=True, exist_ok=True)
+
+datasets = [
+    {
+        "exp_label": "VSe (Messung)",
+        "exp_file": data_dir / "AC3_2026_B01_FelixLaurens_VSe_sum.xy",
+        "exp_color": "tab:blue",
+        "sims": [
+            {
+                "label": "VSe (ICSD 169871, simuliert)",
+                "file": data_dir / "ICSD_CollCode169871_VSe.xy",
+                "color": "tab:cyan",
+                "linestyle": "-",
+                "zorder": 3,
+            },
+            {
+                "label": r"$\mathrm{V_3Se_4}$ (ICSD 604387, simuliert)",
+                "file": data_dir / "ICSD_CollCode604387_V3Se4.xy",
+                "color": "tab:green",
+                "linestyle": "-",
+                "zorder": 4,
+            },
+        ],
+        "out_name": "pxrd_vse_uebereinander.png",
+    },
+    {
+        "exp_label": r"$\mathrm{VSe_2}$ (Messung)",
+        "exp_file": data_dir / "AC3_2026_B01_FelixLaurens_VSe2_sum.xy",
+        "exp_color": "tab:orange",
+        "sims": [
+            {
+                "label": r"$\mathrm{VSe_2}$ (ICSD 86520, simuliert)",
+                "file": data_dir / "ICSD_CollCode86520_VSe2.xy",
+                "color": "tab:red",
+                "linestyle": "-",
+                "zorder": 3,
+            },
+        ],
+        "out_name": "pxrd_vse2_uebereinander.png",
+    },
+]
 
 
 def load_xy(path: Path) -> tuple[np.ndarray, np.ndarray]:
@@ -44,25 +84,51 @@ def load_xy(path: Path) -> tuple[np.ndarray, np.ndarray]:
     return data[:, 0], data[:, 1]
 
 
-def plot_pxrd(label: str, path: Path, output_path: Path, color: str) -> None:
-    """Erzeugt, speichert und zeigt einen einzelnen PXRD-Graphen."""
-    two_theta, intensity = load_xy(path)
+def normalize(y: np.ndarray) -> np.ndarray:
+    max_val = np.max(y)
+    return y / max_val if max_val != 0 else y
 
-    fig, ax = plt.subplots(figsize=(10, 5.2), dpi=150)
-    ax.plot(two_theta, intensity, label=label, color=color, linewidth=1.0)
 
-    ax.set_title(f"PXRD: {label}")
-    ax.set_xlabel(r"2$\theta$ / °")
-    ax.set_ylabel("Intensität (a. u.)")
-    ax.set_xlim(left=0)
+def plot_overlay(ds: dict) -> None:
+    """Legt Messung und eine oder mehrere simulierte ICSD-Dateien übereinander."""
+    exp_x, exp_y = load_xy(ds["exp_file"])
+    exp_y_norm = normalize(exp_y)
+
+    fig, ax = plt.subplots(figsize=(10, 5.5), dpi=150)
+    ax.plot(
+        exp_x,
+        exp_y_norm,
+        label=ds["exp_label"],
+        color=ds["exp_color"],
+        linewidth=1.1,
+        zorder=2,
+    )
+
+    for sim in ds["sims"]:
+        sim_x, sim_y = load_xy(sim["file"])
+        sim_y_norm = normalize(sim_y)
+        ax.plot(
+            sim_x,
+            sim_y_norm,
+            label=sim["label"],
+            color=sim["color"],
+            linewidth=1.1,
+            linestyle=sim["linestyle"],
+            alpha=0.85,
+            zorder=sim["zorder"],
+        )
+
+    ax.set_xlabel(r"$2\theta$ / °")
+    ax.set_ylabel("Normierte Intensität (a. u.)")
+    ax.set_xlim(0, 90)
+    ax.set_ylim(bottom = 0)
     ax.legend()
-    ax.grid(True, linestyle="--", alpha=0.4)
 
     fig.tight_layout()
-    fig.savefig(output_path, dpi=300)
+    fig.savefig(output_dir / ds["out_name"], dpi=300)
 
 
-plot_pxrd("VSe", files["VSe"], output_dir / "pxrd_vse.png", color="darkblue")
-plot_pxrd("VSe₂", files["VSe2"], output_dir / "pxrd_vse2.png", color="red")
+for ds in datasets:
+    plot_overlay(ds)
 
 plt.show()
