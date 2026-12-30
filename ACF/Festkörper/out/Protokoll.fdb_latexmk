@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber out/Protokoll"] 1798649047.59661 "out/Protokoll.bcf" "out/Protokoll.bbl" "out/Protokoll" 1798649066.04975 0
+["biber out/Protokoll"] 1798649110.70098 "out/Protokoll.bcf" "out/Protokoll.bbl" "out/Protokoll" 1798649128.48791 0
   "Festkörper.bib" 1798649039 4744 86133833241dd6b9b26fcd8b4cc37204 ""
-  "out/Protokoll.bcf" 1798649065 108654 66b8270d935f68b944e2ae5378315072 "pdflatex"
+  "out/Protokoll.bcf" 1798649127 108834 fad872750789392e172070e1caf25ee7 "pdflatex"
   (generated)
   "out/Protokoll.bbl"
   "out/Protokoll.blg"
   (rewritten before read)
-["pdflatex"] 1798649060.78738 "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" "out/Protokoll.pdf" "Protokoll" 1798649066.05077 0
+["pdflatex"] 1798649123.27864 "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" "out/Protokoll.pdf" "Protokoll" 1798649128.48887 0
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1785685432 308388 8beece5af3623a89c1be269418f6dfed ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/tfm/public/esvect/vect10.tfm" 1773159000 372 07da2e555f4c8dac959d0bb59cacb4dc ""
   "C:/Users/rothf/AppData/Local/MiKTeX/fonts/tfm/public/esvect/vect5.tfm" 1773159002 372 28e18d88a38be26cb20dc1302f0fdc04 ""
@@ -17,7 +17,6 @@
   "C:/Users/rothf/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1773510517 13333849 995d05613b68dd55c155c9efe122593a ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1001775420 2971 def0b6c1f0b107b3b936def894055589 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1001775420 2900 1537cc8184ad1792082cd229ecc269f4 ""
-  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx0600.tfm" 993061948 3220 e9a21a7d7d0e2fc0e753b29871f8c8de ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx0700.tfm" 993061950 3220 25e4222ac92e5aa3866f7c5aaa811a4a ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx1000.tfm" 993061956 3200 328792ff19833a39406f06fa0555a6dc ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx1728.tfm" 993061962 3204 d35cb76836b6cb4ed404dd64a550530d ""
@@ -89,7 +88,6 @@
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb" 1247596667 32762 7fee39e011c23b3589931effd97b9702 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1247596667 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb" 1247596666 32716 08e384dc442464e7285e891af9f45947 ""
-  "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx0600.pfb" 1215618300 161999 bab6c1b450ca2637878cdf648d04987e ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx0700.pfb" 1215618300 144215 65a43863de88d10fea6df7476a940e8e ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb" 1215618300 145408 bcd327f112f643a875638eafb48d1d8b ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb" 1215618300 139826 3796482349bae544f13f54da58f9706d ""
@@ -349,19 +347,19 @@
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/was/upgreek.sty" 1665850770 5794 9054e31be15d93f1e6bd28cca2b6643f ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/rothf/AppData/Local/Programs/MiKTeX/tex/latex/xfrac/xfrac.sty" 1718270407 14945 a207ee7fd6b8cf6d82afb367c583ddd3 ""
-  "Dateien/PXRD/Graphen/pxrd_vse.png" 1798645801 181843 44de43f2321e5f66b3dbcdc49666b723 ""
+  "Dateien/PXRD/Graphen/pxrd_vse.png" 1798649098 181843 44de43f2321e5f66b3dbcdc49666b723 ""
   "Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png" 1798645801 306183 02866852d4505c3b74aea9785d430a06 ""
-  "Diskussion.tex" 1798649039 2967 e1c5119bb8bcaac744462eb5c8e2c90b ""
+  "Diskussion.tex" 1798649080 3015 2ab43dfad99324bf51b91eb8ba1682f0 ""
   "Durchführung.tex" 1798566086 2068 0e285a04eae40aa1a9219277506ee1d1 ""
   "Einleitung.tex" 1798640959 784 8ca4488b4e1359b59d039d60ba07c45a ""
   "Protokoll.tex" 1798648886 3169 8f08ffc0515e2c273d5da094a7c4d3e0 ""
   "Theorie.tex" 1798640632 3092 2da66e39f9fdd2cf4910737adbb787e0 ""
   "Zusammenfassung.tex" 1798554612 0 d41d8cd98f00b204e9800998ecf8427e ""
   "c:/Users/rothf/OneDrive/Dokumente/Chemie/Latex_Laurens/Poly/ACF/Festkörper/Protokoll.tex" 1798648886 3169 8f08ffc0515e2c273d5da094a7c4d3e0 ""
-  "out/Protokoll.aux" 1798649065 8762 b0332baa7044a546dd52bbe8bb6be61a "pdflatex"
-  "out/Protokoll.bbl" 1798649049 4719 e6253060bb132702b4d06c09dc331f57 "biber out/Protokoll"
-  "out/Protokoll.run.xml" 1798649065 2480 6ed7ec46712771e9a010dd2f6cc815df "pdflatex"
-  "out/Protokoll.toc" 1798649065 1239 e798d4d4bc5c5c0093ec9c191591d77f "pdflatex"
+  "out/Protokoll.aux" 1798649127 9193 6ceea65c83b397e24292eabffdc2ce98 "pdflatex"
+  "out/Protokoll.bbl" 1798649112 6336 738b198e40f15a1b45528a0b11ffc447 "biber out/Protokoll"
+  "out/Protokoll.run.xml" 1798649127 2480 6ed7ec46712771e9a010dd2f6cc815df "pdflatex"
+  "out/Protokoll.toc" 1798649127 1239 e798d4d4bc5c5c0093ec9c191591d77f "pdflatex"
   (generated)
   "out/Protokoll.aux"
   "out/Protokoll.bcf"
