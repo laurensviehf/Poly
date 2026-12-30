@@ -1,5 +1,6 @@
 from pathlib import Path
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
 import numpy as np
 
 # LaTeX-typische Schriftart (Computer Modern / Serif) ohne externe TeX-Installation
@@ -7,6 +8,7 @@ plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["Computer Modern Roman", "CMU Serif", "DejaVu Serif"],
     "mathtext.fontset": "cm",
+    "axes.formatter.use_locale": False,
 })
 
 # Ordner des Skripts (mit Fallback auf den PXRD-Unterordner)
@@ -55,6 +57,14 @@ datasets = [
         "out_name": "pxrd_vse2_uebereinander.png",
     },
 ]
+
+
+def comma_formatter(val: float, _pos: int) -> str:
+    """Formatiert Tick-Beschriftungen mit Komma statt Punkt."""
+    if np.isclose(val, 0.0):
+        return "0"
+    text = f"{val:.4f}".rstrip("0").rstrip(".")
+    return text.replace(".", ",")
 
 
 def load_xy(path: Path) -> tuple[np.ndarray, np.ndarray]:
@@ -121,7 +131,9 @@ def plot_overlay(ds: dict) -> None:
     ax.set_xlabel(r"$2\theta$ / °")
     ax.set_ylabel("Normierte Intensität (a. u.)")
     ax.set_xlim(0, 90)
-    ax.set_ylim(bottom = 0)
+    ax.set_ylim(bottom=0)
+    ax.xaxis.set_major_formatter(FuncFormatter(comma_formatter))
+    ax.yaxis.set_major_formatter(FuncFormatter(comma_formatter))
     ax.legend()
 
     fig.tight_layout()
