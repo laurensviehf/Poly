@@ -555,11 +555,11 @@ INPUT ./Theorie.tex
 INPUT ./Theorie.tex
 INPUT Theorie.tex
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecsx1200.tfm
+INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecsl1000.tfm
 INPUT ./Durchführung.tex
 INPUT ./Durchführung.tex
 INPUT Durchführung.tex
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm
-INPUT c:/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecsl1000.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
 INPUT c:/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmr6.tfm
