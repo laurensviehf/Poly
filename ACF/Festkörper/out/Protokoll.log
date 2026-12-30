@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  30 DEC 2026 15:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.14)  30 DEC 2026 16:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1866,7 +1866,11 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 <to be read again> 
                    \relax 
 l.103 \newpage
-               [1] (Einleitung.tex) (Theorie.tex
+               [1] (Einleitung.tex
+
+LaTeX Warning: Citation 'xx' on page 2 undefined on input line 3.
+
+) (Theorie.tex
 
 LaTeX Warning: Reference `fig:KristallVSe' on page 2 undefined on input line 4.
 
@@ -1879,7 +1883,7 @@ LaTeX Warning: Citation 'xx' on page 2 undefined on input line 33.
 
 LaTeX Warning: Citation 'xx' on page 2 undefined on input line 46.
 
-) (Durchführung.tex
+) [2] (Durchführung.tex
 
 LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
 
@@ -1887,16 +1891,36 @@ LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
 LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
 
 Missing character: There is no � in font cmr10!
-[2]
+
 Underfull \hbox (badness 1552) in paragraph at lines 15--17
 \T1/cmr/m/n/10 In ei-nem Schraub-de-ckel-glas wur-de un-ter Stick-stoff Car-bon Black ($\OT1/cmr/m/n/10 382$$[]$\T1/cmr/m/n/10 ) und PVDF
  []
 
-) (Diskussion.tex) (Zusammenfassung.tex)
+) (Diskussion.tex
+<Dateien/PXRD/Graphen/pxrd_vse.png, id=62, 722.7pt x 375.804pt>
+File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 7.
+(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
+ [3]
+File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 16.
+(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
+File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 29.
+(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
+ [4 <./Dateien/PXRD/Graphen/pxrd_vse.png>]
+File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 38.
+(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
+) (Zusammenfassung.tex)
 
 LaTeX Warning: Empty bibliography on input line 122.
 
-[3] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
+[5] (c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -1915,17 +1939,17 @@ Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 58868 strings out of 467867
- 1407115 string characters out of 5418334
- 2429872 words of memory out of 5000000
- 86919 multiletter control sequences out of 15000+600000
- 655733 words of font info for 119 fonts, out of 8000000 for 9000
+ 58927 strings out of 467867
+ 1408048 string characters out of 5418334
+ 2429401 words of memory out of 5000000
+ 86960 multiletter control sequences out of 15000+600000
+ 660376 words of font info for 133 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
- 108i,19n,118p,11315b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx0800.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1200.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (4 pages, 208254 bytes).
+ 108i,20n,118p,11315b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfbx1728.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0600.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0700.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm0900.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfrm1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx0800.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1000.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1200.pfb><C:/Users/rothf/AppData/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx1440.pfb>
+Output written on c:\Users\rothf\OneDrive\Dokumente\Chemie\Latex_Laurens\Poly\ACF\Festkörper\out\Protokoll.pdf (6 pages, 402835 bytes).
 PDF statistics:
- 166 PDF objects out of 1000 (max. 8388607)
- 17 named destinations out of 1000 (max. 500000)
- 109 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 207 PDF objects out of 1000 (max. 8388607)
+ 25 named destinations out of 1000 (max. 500000)
+ 130 words of extra memory for PDF output out of 10000 (max. 10000000)
 
