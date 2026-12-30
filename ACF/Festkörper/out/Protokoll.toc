@@ -11,6 +11,6 @@
 \contentsline {subsection}{\numberline {3.4}Durchführung des Interkalationsversuchs von \ch {VSe2}}{3}{subsection.3.4}%
 \contentsline {section}{\numberline {4}Diskussion}{3}{section.4}%
 \contentsline {subsection}{\numberline {4.1}Vanadiumselenid}{3}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Vanadiumdiselenid}{4}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Zusammenfassung}{5}{section.5}%
+\contentsline {subsection}{\numberline {4.2}Vanadiumdiselenid}{5}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Zusammenfassung}{6}{section.5}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

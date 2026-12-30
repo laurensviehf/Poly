@@ -1,0 +1,166 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{icsd_2027-04-15_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1f1485797276d2af05f8df4349d38635}{%
+           family={ICSD},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {DataverseNL}%
+      }
+      \strng{namehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{fullhash}{1f1485797276d2af05f8df4349d38635}
+      \strng{fullhashraw}{1f1485797276d2af05f8df4349d38635}
+      \strng{bibnamehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authorbibnamehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authornamehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authorfullhash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authorfullhashraw}{1f1485797276d2af05f8df4349d38635}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{CoreTrustSeal certification}
+      \field{note}{Artwork Size: 227685 Pages: 227685}
+      \field{title}{2027-04-15 - {ICSD} - {CoreTrustSeal} {Requirements} 2023-2025}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.34894/OUOIGS
+      \endverb
+      \verb{urlraw}
+      \verb https://dataverse.nl/citation?persistentId=doi:10.34894/OUOIGS
+      \endverb
+      \verb{url}
+      \verb https://dataverse.nl/citation?persistentId=doi:10.34894/OUOIGS
+      \endverb
+      \keyw{Business and Management,FOS: Economics and business,Other}
+    \endentry
+    \entry{muller_anorganische_2006}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1ab9b65be04ce773e865770c1219c8ba}{%
+           family={Müller},
+           familyi={M\bibinitperiod},
+           given={Ulrich},
+           giveni={U\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {de}%
+      }
+      \list{location}{1}{%
+        {Wiesbaden}%
+      }
+      \list{publisher}{1}{%
+        {Vieweg+Teubner}%
+      }
+      \strng{namehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{fullhash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{fullhashraw}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{bibnamehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authorbibnamehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authornamehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authorfullhash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authorfullhashraw}{1ab9b65be04ce773e865770c1219c8ba}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-8351-0107-4 978-3-8351-9043-6}
+      \field{title}{Anorganische {Strukturchemie}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2006}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1007/978-3-8351-9043-6
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\HYPV7F8G\\Müller - 2006 - Anorganische Strukturchemie.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1007/978-3-8351-9043-6
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1007/978-3-8351-9043-6
+      \endverb
+      \keyw{Bindungen,chemische Bindung,Festkörper,Gitterenergie,ionische Verbindungen,Kugelpackungen,Molekül,Phasen,Phasendiagramme,Phasenumwandlungen,Polymorphie,Struktur,Symmetrie,Verknüpfte Polyeder,Zintl-Phasen}
+    \endentry
+    \entry{massa_kristallstrukturbestimmung_2015}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=3f8dabe11903d955a0ab19ff5b2c7e7f}{%
+           family={Massa},
+           familyi={M\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {de}%
+      }
+      \list{location}{1}{%
+        {Wiesbaden}%
+      }
+      \list{publisher}{1}{%
+        {Springer Fachmedien}%
+      }
+      \strng{namehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{fullhash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{fullhashraw}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{bibnamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authorbibnamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authornamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authorfullhash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authorfullhashraw}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-658-09411-9 978-3-658-09412-6}
+      \field{title}{Kristallstrukturbestimmung}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1007/978-3-658-09412-6
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\VMT6BAIW\\Massa - 2015 - Kristallstrukturbestimmung.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/978-3-658-09412-6
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/978-3-658-09412-6
+      \endverb
+      \keyw{Crystallography,Fehlordnungserscheinung,Flächendetektor-Messung,Kristallgitter,Messmethoden,Röntgenbeugung,Röntgenstrukturanalyse,Strukturfaktoren,Strukturlösung,Strukturmodell,Verzwillingung}
+    \endentry
+  \enddatalist
+  \missing{xx}
+\endrefsection
+\endinput
+
