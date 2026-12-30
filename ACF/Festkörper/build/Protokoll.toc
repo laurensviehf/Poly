@@ -4,8 +4,8 @@
 \contentsline {subsection}{\numberline {2.1}Struktur von Vanadiumselenid}{2}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Struktur von Vanadiumdiselenid}{2}{subsection.2.2}%
 \contentsline {subsection}{\numberline {2.3}Elektrochemische Interkalation}{2}{subsection.2.3}%
-\contentsline {section}{\numberline {3}Durchführung}{2}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Vanadiumselenid}{2}{subsection.3.1}%
+\contentsline {section}{\numberline {3}Durchführung}{3}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Vanadiumselenid}{3}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Vanadiumdiselenid}{3}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Komposit}{3}{subsection.3.3}%
 \contentsline {subsection}{\numberline {3.4}Durchführung des Interkalationsversuchs von \ch {VSe2}}{3}{subsection.3.4}%
