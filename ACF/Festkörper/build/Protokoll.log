@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.4.16)  30 DEC 2026 17:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.4.16)  2 JAN 2027 12:51
 entering extended mode
  \write18 enabled.
  file:line:error style messages enabled.
@@ -1790,13 +1790,20 @@ Package biblatex Info: Automatic encoding selection.
 \openout5 = `Protokoll.bcf'.
 
 Package biblatex Info: Trying to load bibliographic data...
-Package biblatex Info: ... file 'Protokoll.bbl' not found.
+Package biblatex Info: ... file 'Protokoll.bbl' found.
+ (build/Protokoll.bbl
 
-No file Protokoll.bbl.
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                xx
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+)
 Package biblatex Info: Reference section=0 on input line 70.
 Package biblatex Info: Reference segment=0 on input line 70.
 Package hyperref Info: Link coloring OFF on input line 70.
-(build/Protokoll.out) (build/Protokoll.out)
+ (build/Protokoll.out) (build/Protokoll.out)
 \@outlinefile=\write6
 \openout6 = `Protokoll.out'.
 
@@ -1855,24 +1862,22 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 <to be read again> 
                    \relax 
 l.103 \newpage
-               [1] (./Einleitung.tex
+               [1] (./Einleitung.tex) (./Theorie.tex
 
-LaTeX Warning: Citation 'xx' on page 2 undefined on input line 3.
+LaTeX Warning: Citation 'xx' on page 2 undefined on input line 4.
 
-) (./Theorie.tex
-
-LaTeX Warning: Reference `fig:KristallVSe' on page 2 undefined on input line 4.
-
-
-LaTeX Warning: Reference `fig:KristallVSe2' on page 2 undefined on input line 17.
-
-
-LaTeX Warning: Citation 'xx' on page 2 undefined on input line 33.
-
-
-LaTeX Warning: Citation 'xx' on page 2 undefined on input line 46.
-
-) [2] (./Durchführung.tex
+<Bilder/ICSD_CollCode169871.png, id=58, 775.89874pt x 512.91624pt>
+File: Bilder/ICSD_CollCode169871.png Graphic file (type png)
+<use Bilder/ICSD_CollCode169871.png>
+Package pdftex.def Info: Bilder/ICSD_CollCode169871.png  used on input line 8.
+(pdftex.def)             Requested size: 418.25368pt x 276.49323pt.
+[2 <./Bilder/ICSD_CollCode169871.png>]
+<Bilder/ICSD_CollCode86520.png, id=74, 775.89874pt x 512.91624pt>
+File: Bilder/ICSD_CollCode86520.png Graphic file (type png)
+<use Bilder/ICSD_CollCode86520.png>
+Package pdftex.def Info: Bilder/ICSD_CollCode86520.png  used on input line 22.
+(pdftex.def)             Requested size: 418.25368pt x 276.49323pt.
+) [3 <./Bilder/ICSD_CollCode86520.png>] (./Durchführung.tex
 
 LaTeX Warning: Command \textdegree invalid in math mode on input line 5.
 
@@ -1886,62 +1891,52 @@ Underfull \hbox (badness 1552) in paragraph at lines 15--17
  []
 
 ) (./Diskussion.tex
-<Dateien/PXRD/Graphen/pxrd_vse.png, id=64, 722.7pt x 375.804pt>
+<Dateien/PXRD/Graphen/pxrd_vse.png, id=92, 722.7pt x 375.804pt>
 File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
 <use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 7.
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 9.
 (pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
- [3]
-File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
-<use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 16.
+ [4]
+<Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png, id=101, 722.7pt x 397.485pt>
+File: Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png  used on input line 18.
+(pdftex.def)             Requested size: 418.25368pt x 230.03806pt.
+ [5{c:/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./Dateien/PXRD/Graphen/pxrd_vse.png> <./Dateien/PXRD/Graphen/pxrd_vse_uebereinander.png>]
+<Dateien/PXRD/Graphen/pxrd_vse2.png, id=115, 722.7pt x 375.804pt>
+File: Dateien/PXRD/Graphen/pxrd_vse2.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse2.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse2.png  used on input line 37.
 (pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
-File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
-<use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 29.
-(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
- [4 <./Dateien/PXRD/Graphen/pxrd_vse.png>]
-File: Dateien/PXRD/Graphen/pxrd_vse.png Graphic file (type png)
-<use Dateien/PXRD/Graphen/pxrd_vse.png>
-Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse.png  used on input line 38.
-(pdftex.def)             Requested size: 418.25368pt x 217.49052pt.
-) (./Zusammenfassung.tex)
-
-LaTeX Warning: Empty bibliography on input line 122.
-
-[5] (build/Protokoll.aux)
+<Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png, id=117, 722.7pt x 397.485pt>
+File: Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png Graphic file (type png)
+<use Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png>
+Package pdftex.def Info: Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png  used on input line 46.
+(pdftex.def)             Requested size: 418.25368pt x 230.03806pt.
+ [6 <./Dateien/PXRD/Graphen/pxrd_vse2.png>]) (./Zusammenfassung.tex) [7 <./Dateien/PXRD/Graphen/pxrd_vse2_uebereinander.png>] (build/Protokoll.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-03-14>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `Protokoll.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                Protokoll
-(biblatex)                and rerun LaTeX afterwards.
-
 Package logreq Info: Writing requests to 'Protokoll.run.xml'.
 \openout1 = `Protokoll.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 58568 strings out of 474103
- 1388803 string characters out of 5747481
- 2404306 words of memory out of 5000000
- 80074 multiletter control sequences out of 15000+600000
- 589624 words of font info for 127 fonts, out of 8000000 for 9000
+ 58716 strings out of 474103
+ 1393601 string characters out of 5747481
+ 2402999 words of memory out of 5000000
+ 80206 multiletter control sequences out of 15000+600000
+ 590310 words of font info for 128 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  108i,20n,107p,10985b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx0700.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx0800.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb>
-Output written on build/Protokoll.pdf (6 pages, 358654 bytes).
+<c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx0700.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx0800.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb><c:/texlive/2024/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
+Output written on build/Protokoll.pdf (8 pages, 1459227 bytes).
 PDF statistics:
- 211 PDF objects out of 1000 (max. 8388607)
- 165 compressed objects within 2 object streams
- 26 named destinations out of 1000 (max. 500000)
- 130 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 281 PDF objects out of 1000 (max. 8388607)
+ 217 compressed objects within 3 object streams
+ 38 named destinations out of 1000 (max. 500000)
+ 179 words of extra memory for PDF output out of 10000 (max. 10000000)
 

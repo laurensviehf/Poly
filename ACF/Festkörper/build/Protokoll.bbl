@@ -1,0 +1,221 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{kannen_alkaline_2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=01e36e09e8b82c409f66f5753bc52bdd}{%
+           family={Kannen},
+           familyi={K\bibinitperiod},
+           given={Bastian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=75d7341f1c23db67fd45ec17ebd4f234}{%
+           family={Rasche},
+           familyi={R\bibinitperiod},
+           given={Bertold},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{fullhash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{fullhashraw}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{bibnamehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authorbibnamehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authornamehash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authorfullhash}{407b5b8fecf60e4657313082ec5405c2}
+      \strng{authorfullhashraw}{407b5b8fecf60e4657313082ec5405c2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We report on the series of the alkali metal intercalates of VSe2 synthesised by electrochemical means in an aqueous environment. For all alkali metals we find water-conintercalated structures (stage I and stage II), of which only the sodium structure had been reported so far. The new structures are analyzed by powder X-ray diffraction and Rietveld refinement. Their (meta-)stability is investigated in terms of the open circuit potential, revealing the sensitivity towards oxygen. Except for the lithium intercalate these structures transform into water-free alkali metal intercalates under vacuum. In addition, scanning electron microscopy reveals the impact of different electrochemical intercalation techniques yielding different intercalation rates. This paves the way for future single crystal investigations.}
+      \field{issn}{1521-3749}
+      \field{journaltitle}{Zeitschrift für anorganische und allgemeine Chemie}
+      \field{number}{2}
+      \field{title}{Alkaline {Metal} {Intercalates} of {VSe2} by {Electrochemical} {Intercalation}}
+      \field{urlday}{28}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{650}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{e202300165}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1002/zaac.202300165
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\PZ74TJ9A\\Kannen und Rasche - 2024 - Alkaline Metal Intercalates of VSe2 by Electrochemical Intercalation.pdf:application/pdf;Snapshot:C\:\\Users\\rothf\\Zotero\\storage\\QD79YBXE\\zaac.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/zaac.202300165
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/abs/10.1002/zaac.202300165
+      \endverb
+      \keyw{alkaline metal intercalates,electrochemical intercalation,intercalation rate,transition metal chalcogenides,vanadium selenide}
+    \endentry
+    \entry{icsd_2027-04-15_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1f1485797276d2af05f8df4349d38635}{%
+           family={ICSD},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {DataverseNL}%
+      }
+      \strng{namehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{fullhash}{1f1485797276d2af05f8df4349d38635}
+      \strng{fullhashraw}{1f1485797276d2af05f8df4349d38635}
+      \strng{bibnamehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authorbibnamehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authornamehash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authorfullhash}{1f1485797276d2af05f8df4349d38635}
+      \strng{authorfullhashraw}{1f1485797276d2af05f8df4349d38635}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{CoreTrustSeal certification}
+      \field{note}{Artwork Size: 227685 Pages: 227685}
+      \field{title}{2027-04-15 - {ICSD} - {CoreTrustSeal} {Requirements} 2023-2025}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.34894/OUOIGS
+      \endverb
+      \verb{urlraw}
+      \verb https://dataverse.nl/citation?persistentId=doi:10.34894/OUOIGS
+      \endverb
+      \verb{url}
+      \verb https://dataverse.nl/citation?persistentId=doi:10.34894/OUOIGS
+      \endverb
+      \keyw{Business and Management,FOS: Economics and business,Other}
+    \endentry
+    \entry{muller_anorganische_2006}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1ab9b65be04ce773e865770c1219c8ba}{%
+           family={Müller},
+           familyi={M\bibinitperiod},
+           given={Ulrich},
+           giveni={U\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {de}%
+      }
+      \list{location}{1}{%
+        {Wiesbaden}%
+      }
+      \list{publisher}{1}{%
+        {Vieweg+Teubner}%
+      }
+      \strng{namehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{fullhash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{fullhashraw}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{bibnamehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authorbibnamehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authornamehash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authorfullhash}{1ab9b65be04ce773e865770c1219c8ba}
+      \strng{authorfullhashraw}{1ab9b65be04ce773e865770c1219c8ba}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-8351-0107-4 978-3-8351-9043-6}
+      \field{title}{Anorganische {Strukturchemie}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2006}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1007/978-3-8351-9043-6
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\HYPV7F8G\\Müller - 2006 - Anorganische Strukturchemie.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1007/978-3-8351-9043-6
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1007/978-3-8351-9043-6
+      \endverb
+      \keyw{Bindungen,chemische Bindung,Festkörper,Gitterenergie,ionische Verbindungen,Kugelpackungen,Molekül,Phasen,Phasendiagramme,Phasenumwandlungen,Polymorphie,Struktur,Symmetrie,Verknüpfte Polyeder,Zintl-Phasen}
+    \endentry
+    \entry{massa_kristallstrukturbestimmung_2015}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=3f8dabe11903d955a0ab19ff5b2c7e7f}{%
+           family={Massa},
+           familyi={M\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {de}%
+      }
+      \list{location}{1}{%
+        {Wiesbaden}%
+      }
+      \list{publisher}{1}{%
+        {Springer Fachmedien}%
+      }
+      \strng{namehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{fullhash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{fullhashraw}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{bibnamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authorbibnamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authornamehash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authorfullhash}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \strng{authorfullhashraw}{3f8dabe11903d955a0ab19ff5b2c7e7f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-658-09411-9 978-3-658-09412-6}
+      \field{title}{Kristallstrukturbestimmung}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1007/978-3-658-09412-6
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\rothf\\Zotero\\storage\\VMT6BAIW\\Massa - 2015 - Kristallstrukturbestimmung.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/978-3-658-09412-6
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/978-3-658-09412-6
+      \endverb
+      \keyw{Crystallography,Fehlordnungserscheinung,Flächendetektor-Messung,Kristallgitter,Messmethoden,Röntgenbeugung,Röntgenstrukturanalyse,Strukturfaktoren,Strukturlösung,Strukturmodell,Verzwillingung}
+    \endentry
+  \enddatalist
+  \missing{xx}
+\endrefsection
+\endinput
+

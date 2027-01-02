@@ -25,14 +25,14 @@ datasets = [
         "exp_color": "tab:blue",
         "sims": [
             {
-                "label": "VSe (ICSD 169871, simuliert)",
+                "label": "VSe (ICSD 169871, berechnet)",
                 "file": data_dir / "ICSD_CollCode169871_VSe.xy",
                 "color": "tab:cyan",
                 "linestyle": "-",
                 "zorder": 3,
             },
             {
-                "label": r"$\mathrm{V_3Se_4}$ (ICSD 604387, simuliert)",
+                "label": r"$\mathrm{V_3Se_4}$ (ICSD 604387, berechnet)",
                 "file": data_dir / "ICSD_CollCode604387_V3Se4.xy",
                 "color": "tab:green",
                 "linestyle": "-",
@@ -47,7 +47,7 @@ datasets = [
         "exp_color": "tab:orange",
         "sims": [
             {
-                "label": r"$\mathrm{VSe_2}$ (ICSD 86520, simuliert)",
+                "label": r"$\mathrm{VSe_2}$ (ICSD 86520, berechnet)",
                 "file": data_dir / "ICSD_CollCode86520_VSe2.xy",
                 "color": "tab:red",
                 "linestyle": "-",
@@ -134,7 +134,7 @@ def plot_overlay(ds: dict) -> None:
     ax.set_ylim(bottom=0)
     ax.xaxis.set_major_formatter(FuncFormatter(comma_formatter))
     ax.yaxis.set_major_formatter(FuncFormatter(comma_formatter))
-    ax.legend()
+    ax.legend(frameon=False)
 
     fig.tight_layout()
     fig.savefig(output_dir / ds["out_name"], dpi=300)
